@@ -10,8 +10,8 @@ public class DroneVault
 
     public List<Drone> GetDrones()
     {
-        // TODO: Returner en ny List<Drone> som inneholder samme objekter.
-        return new List<Drone>();
+        // Prøvar med foreslått syntax
+        return [.. drones];
     }
 
     public void PrintAll()

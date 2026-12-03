@@ -4,7 +4,11 @@ vault.Add(new Drone("Echo"));
 
 List<Drone> copy = vault.GetDrones();
 
-// TODO: Eksperimenter med RemoveAt og deretter endring av Name.
-
+Console.WriteLine(copy[0].Name);
+copy.RemoveAt(0);
+Console.WriteLine(copy[0].Name);
+copy[0].Name = "Reginald";
+Console.WriteLine(vault.GetDrones()[0].Name);
+Console.WriteLine(copy[0].Name);
 Console.WriteLine($"Vault count: {vault.Count}");
 vault.PrintAll();
