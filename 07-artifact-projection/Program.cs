@@ -10,10 +10,7 @@ List<Artifact> artifacts = new List<Artifact>
 
 List<string> namn = artifacts.Select(n => n.Name).ToList();
 List<int> risk = artifacts.Select(n => n.Risk).ToList();
-List<string> formatert = artifacts.Select(n=>
-{
-    return $"{n.Name} ({n.Origin})";
-}).ToList();
+List<string> formatert = artifacts.Select(n=> $"{n.Name} ({n.Origin})").ToList();
 
 foreach(string name in namn) ConsolePlus(name, ConsoleColor.Yellow);
 Console.WriteLine("----------------------------");
